@@ -1,0 +1,2 @@
+[ERROR] 2026-05-10 21:19:05.520746 -> Documento inválido
+[EVENTO] 2026-05-10 21:20:19.550761 -> Cliente registrado
